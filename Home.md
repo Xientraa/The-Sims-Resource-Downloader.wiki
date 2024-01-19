@@ -21,7 +21,7 @@ python -m venv venv
 
 Once an environment has been made, run the following command to load the environment, this command will need to be executed in any new terminal before using this tool:
 ```cmd
-call venv\Scripts\activate
+venv\Scripts\activate.bat
 ```
 
 Then run the following command to install the needed dependencies:
